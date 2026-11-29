@@ -31,7 +31,7 @@ a{color:inherit}
 .story p{font-size:18px}
 .card{max-width:680px;margin:0 auto;background:var(--card);border:3px solid #fff;border-radius:14px;box-shadow:8px 8px 0 var(--k);padding:22px 18px 24px;opacity:0;transform:translateY(24px) rotate(-.6deg);transition:opacity .6s,transform .6s}
 .card.on{opacity:1;transform:rotate(-.6deg)}
-#r2 .card.on{transform:rotate(.6deg)}#r3 .card.on{transform:rotate(-.3deg)}
+#r2 .card.on{transform:rotate(.6deg)}#plan .card.on{transform:rotate(.4deg)}#r3 .card.on{transform:rotate(-.3deg)}
 .card h2{font-size:clamp(26px,6.4vw,38px);line-height:1.04;margin-bottom:14px;text-shadow:3px 3px 0 var(--k)}
 .big{display:flex;gap:14px;align-items:center;margin:6px 0 16px}
 .big b{font-size:clamp(46px,14vw,76px);white-space:nowrap;line-height:.9;color:var(--y);text-shadow:4px 4px 0 var(--k)}
@@ -94,6 +94,37 @@ input[type=range]{width:100%;accent-color:var(--y);height:30px}
 .end p{max-width:520px;margin:14px auto 0}
 footer{background:#2a1f8f;padding:20px;font-size:12.5px;color:#e4e2ff}
 footer div{max-width:680px;margin:0 auto}
+.soc{padding:56px 16px 6px}.soc>div{max-width:680px;margin:0 auto}
+.soc h2,.why h2{font-size:clamp(28px,7vw,42px);line-height:1.05;text-shadow:3px 3px 0 var(--k);margin-bottom:10px}
+.soc>div>p{margin-bottom:18px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gal figure{background:var(--card);border:3px solid #fff;border-radius:12px;box-shadow:5px 5px 0 var(--k);padding:8px}
+.gal img{display:block;width:100%;height:auto;border-radius:6px}
+.gal a{display:block;margin-top:8px;text-align:center;font-size:13px;color:var(--y);font-weight:800}
+.why{padding:56px 16px 10px}.why>div{max-width:680px;margin:0 auto}
+.why ul{list-style:none;display:grid;gap:10px;margin-top:14px}
+.why li{background:var(--card);border:3px solid #fff;border-radius:12px;box-shadow:5px 5px 0 var(--k);padding:12px 14px;font-size:14.5px}
+.why li b{display:block;font-size:18px;color:var(--y);font-family:"Lilita One","Arial Black",Impact,sans-serif;font-weight:400}
+@media(max-width:560px){.gal{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{background:rgba(255,255,255,.14);border:3px solid #fff;border-radius:12px;padding:12px;box-shadow:4px 4px 0 var(--k)}
+.tile b{display:block;font-size:clamp(40px,11vw,56px);line-height:1;color:var(--y);text-shadow:3px 3px 0 var(--k);white-space:nowrap}
+.tile span{font-size:13.5px;line-height:1.3;display:block;margin-top:4px}
+#pw{flex-wrap:wrap}
+.pn{background:rgba(255,255,255,.16);border-left:6px solid var(--y);border-radius:8px;padding:12px 14px;font-size:14.5px;min-height:150px}
+.pn h4{font-size:22px;margin-bottom:6px;color:var(--y)}
+.pn p{margin:6px 0}.pn .chip{display:block;white-space:normal;border-radius:10px;margin-top:8px}
+.goal{background:var(--y);color:var(--k);padding:10px 14px;border:3px solid var(--k);box-shadow:4px 4px 0 var(--k);border-radius:8px;font-size:15px}
+.chips .chip{display:block;white-space:normal;margin:6px 0;border-radius:10px;font-size:14px}
+details{background:rgba(255,255,255,.14);border:3px solid #fff;border-radius:12px;margin:9px 0;padding:0 14px}
+summary{cursor:pointer;font-size:19px;padding:10px 0;list-style:none}
+summary::-webkit-details-marker{display:none}summary:focus-visible{outline:3px solid var(--y)}
+details[open] summary{color:var(--y)}
+details p{font-size:14.5px;margin:0 0 8px}details .ev{color:#e4e2ff;font-size:13px;padding-bottom:8px}
+.wk{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.wk div{background:rgba(255,255,255,.14);border:2px solid #fff;border-radius:10px;padding:8px 10px;font-size:13.5px;line-height:1.3}
+.wk b{display:block;font-size:20px;color:var(--y);margin-bottom:2px}
+@media(min-width:560px){.wk{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:440px){.duo,.st{grid-template-columns:1fr}.ringbox{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.card{opacity:1;transform:none}}
 </style>
@@ -102,9 +133,9 @@ footer div{max-width:680px;margin:0 auto}
 
 <header class="hero">
 <h1 class="d">Informar <span>jugando</span></h1>
-<p>Tres rondas de datos para entender cómo se informa la gente joven y cómo llegan las noticias a una comunidad gamer.</p>
+<p>Tres rondas de datos y un plan de acción para entender cómo se informan los jóvenes en redes y cómo llegar a ellos.</p>
 <nav class="nav" aria-label="Rondas">
-<a href="#r1">Ronda 1: jóvenes y redes</a><a href="#r2">Ronda 2: TikTok y Discord</a><a href="#r3">Ronda 3: rumor y oficial</a>
+<a href="#r1">Ronda 1: jóvenes y redes</a><a href="#r2">Ronda 2: TikTok y Discord</a><a href="#r3">Ronda 3: rumor y oficial</a><a href="#plan">Plan de acción</a><a href="#redes">Para redes</a><a href="#criterios">Cómo se pensó</a>
 </nav>
 </header>
 
@@ -138,26 +169,28 @@ footer div{max-width:680px;margin:0 auto}
 <!-- RONDA 2 -->
 <section class="sec" id="r2">
 <div class="story"><span class="tag d">Ronda 2</span>
-<p>En la comunidad de Fortnite, el video corto avisa y el servidor conversa. Rados es un buen caso: la misma noticia nace en TikTok y se discute en Discord.</p></div>
+<p>Los jóvenes no esperan al noticiero: ven videos, siguen a personas y pasan por varias plataformas en una semana. Quienes informan están aprendiendo a llegar a ellos donde ya están.</p></div>
 <article class="card">
-<h2 class="d">TikTok avisa a cientos de miles; el Discord conversa con miles</h2>
-<div class="vs d"><b>×139</b></div>
-<div class="duo">
-<div class="it tk"><h3 class="d">TikTok</h3><div class="n d">434,1 mil</div><small>seguidores en @rados.sb</small>
-<span class="chip">29,2 M de me gusta</span><span class="chip">39,8 mil a 592,1 mil reproducciones por video</span><div id="s1"></div></div>
-<div class="it dc"><h3 class="d">Discord</h3><div class="n d">3.125</div><small>miembros en Radossb Comunidad</small>
-<span class="chip">canales de noticias y drops</span><span class="chip">equipos y sorteos</span><div id="s2"></div></div>
+<h2 class="d">Los jóvenes prefieren ver y seguir personas; los medios se adaptan</h2>
+<h3 class="d">Qué hacen los jóvenes</h3>
+<div class="tiles">
+<div class="tile"><b class="d" data-n="51" data-u=" %">0</b><span>de los jóvenes en redes presta más atención a creadores que a medios tradicionales (39 %).</span></div>
+<div class="tile"><b class="d" data-n="73" data-u=" %">0</b><span>ve videos breves de noticias cada semana (60 % de los mayores de 54, dato de 2024).</span></div>
+<div class="tile"><b class="d" data-n="32" data-u=" %">0</b><span>prefiere ver las noticias en línea en vez de leerlas (25 % de los mayores).</span></div>
+<div class="tile"><b class="d" data-n="4.6" data-u="">0</b><span>plataformas usa por semana para informarse y entretenerse (3,4 los mayores).</span></div>
 </div>
-<p class="det" aria-live="polite">Toca una barra para ver qué hace cada plataforma.</p>
-<p class="nota"><b>Ojo.</b> Seguidores y miembros no miden lo mismo: uno es alcance, el otro participación. Las barras (escala de 1 a 10) son una valoración editorial, no una medición.</p>
-<p class="met">Fuente: capturas del perfil @rados.sb y del servidor Radossb Comunidad, al momento de la captura. ×139 = 434.100 ÷ 3.125.</p>
-<a class="cta" href="https://www.tiktok.com/@rados.sb" target="_blank" rel="noopener">Sigue a Rados en TikTok</a>
+<h3 class="d">Cómo se adaptan quienes informan</h3>
+<div class="tabs" id="pw" role="group" aria-label="Estrategias"></div>
+<div class="pn" id="pn" aria-live="polite"></div>
+<p class="nota"><b>Ojo.</b> Son promedios de varios países y no miden solo a Chile. La atención a creadores varía por región: en Europa y América Latina, incluso los jóvenes prestan más atención a medios tradicionales. Y depender de una persona tiene riesgos: cuando el creador se va, puede llevarse a la audiencia.</p>
+<p class="met">Fuente: Instituto Reuters, <a href="https://reutersinstitute.politics.ox.ac.uk/comprender-las-audiencias-jovenes-en-una-epoca-de-cambios-veloces" target="_blank" rel="noopener">Comprender a las audiencias jóvenes</a> (abril de 2026), con datos del Digital News Report 2025 y ejemplos del propio informe. Jóvenes: 18 a 24 años.</p>
+<a class="cta" href="#plan">Mira el plan de acción</a>
 </article></section>
 
 <!-- RONDA 3 -->
 <section class="sec" id="r3">
 <div class="story"><span class="tag d">Ronda 3</span>
-<p>Para el jugador competitivo, enterarse tarde duele; enterarse mal, más. Esa duda es real: cada vez más jóvenes dicen no saber qué es verdad en internet.</p></div>
+<p>Informarse rápido tiene un costo: el rumor corre más que la nota oficial. Y a los jóvenes les importa, porque cada vez más dicen no saber qué es verdad en internet.</p></div>
 <article class="card">
 <h2 class="d">Entre el rumor y la nota oficial, el dato necesita fuente</h2>
 <div class="ringbox"><div class="ring d" id="ring"><b>0 %</b></div>
@@ -168,11 +201,58 @@ footer div{max-width:680px;margin:0 auto}
 <div class="st"><div class="f"><h3 class="d">Filtración</h3><em>Sin confirmar</em><br>Corre rápido, no tiene fuente verificable. Se publica con etiqueta de rumor.</div>
 <div class="o" id="of"><h3 class="d">Nota oficial</h3><em id="os">Pendiente</em><br><span id="ot">Todavía no hay respaldo del desarrollador.</span></div></div>
 <p class="det" id="rd" aria-live="polite">Hora 0: solo hay rumor. Cada pieza lo marca como no confirmado.</p>
-<p class="nota"><b>Ojo.</b> El reloj es un ejemplo ilustrativo (la nota oficial llega a las 30 h) y los casos de muestra no representan a toda la comunidad: en nuestra muestra de ejemplo, 1 de cada 4 rumores se confirmó tal cual.</p>
-<p class="met">Fuente: Instituto Reuters, <a href="https://reutersinstitute.politics.ox.ac.uk/comprender-las-audiencias-jovenes-en-una-epoca-de-cambios-veloces" target="_blank" rel="noopener">Comprender a las audiencias jóvenes</a> (60 % de preocupación, 2025). El reloj y la muestra son de ejemplo.</p>
-<a class="cta" href="https://discord.gg/yjZpZkdvsM" target="_blank" rel="noopener">Únete al Discord y pregunta antes de compartir</a>
+<p class="nota"><b>Ojo.</b> El reloj es un ejemplo ilustrativo (la nota oficial llega a las 30 h). Los jóvenes confían un poco menos en las noticias (37 %, frente a 46 % de los mayores de 54), pero muchos recurren a otras personas y a la IA para verificar lo que ven.</p>
+<p class="met">Fuente: Instituto Reuters, <a href="https://reutersinstitute.politics.ox.ac.uk/comprender-las-audiencias-jovenes-en-una-epoca-de-cambios-veloces" target="_blank" rel="noopener">Comprender a las audiencias jóvenes</a> (60 % de preocupación, 2025). Confianza: mismo informe. El reloj y la muestra son de ejemplo.</p>
+<button class="cta" type="button" data-share>Comparte esta guía de verificación</button>
 </article></section>
 </main>
+
+<!-- PLAN -->
+<section class="sec" id="plan">
+<div class="story"><span class="tag d">Plan de acción</span>
+<p>Con lo aprendido, la comunidad de Fortnite sirve de laboratorio: es una audiencia joven que se informa en redes y quiere el dato rápido, claro y verificado. Este plan propone cómo un medio o un creador puede llegar a más jóvenes como ella.</p></div>
+<article class="card">
+<h2 class="d">Seis jugadas para llegar a más jóvenes</h2>
+<p class="goal"><b>Objetivo.</b> Que más jóvenes se informen de forma rápida, clara y verificada, y se queden a conversar.</p>
+<h3 class="d">A quién le hablamos</h3>
+<div class="chips"><span class="chip">Competitivo: quiere el dato y rapidez</span><span class="chip">Casual: quiere una explicación simple</span><span class="chip">Social: quiere conversar y confiar</span></div>
+<h3 class="d">Las jugadas</h3>
+<details open><summary class="d">1. Entra por video vertical con subtítulos</summary><p><b>Qué hacer:</b> videos de 30 a 40 segundos con el dato primero y el sentido después.</p><p class="ev">Evidencia: 73 % ve videos breves cada semana y 32 % prefiere ver las noticias.</p></details>
+<details><summary class="d">2. Pon una cara y una voz</summary><p><b>Qué hacer:</b> un presentador o presentadora fija que explique con cercanía, sin perder la marca.</p><p class="ev">Evidencia: 51 % presta más atención a creadores que a medios tradicionales.</p></details>
+<details><summary class="d">3. Explica sin jerga</summary><p><b>Qué hacer:</b> definir cada término la primera vez y cerrar con «qué significa para tu partida».</p><p class="ev">Evidencia: 21 % evita las noticias por irrelevantes y 15 % porque cuesta entenderlas.</p></details>
+<details><summary class="d">4. Mezcla dato y entretenimiento</summary><p><b>Qué hacer:</b> sumar humor, memes y eventos al parche, sin perder rigor.</p><p class="ev">Evidencia: las noticias divertidas son el 5.º tema de interés de los jóvenes (el 10.º en mayores).</p></details>
+<details><summary class="d">5. Verifica a la vista</summary><p><b>Qué hacer:</b> etiquetar cada dato como oficial o rumor y enlazar la fuente.</p><p class="ev">Evidencia: 60 % de los jóvenes se preocupa por distinguir lo real de lo falso.</p></details>
+<details><summary class="d">6. Lleva la conversación a un espacio propio</summary><p><b>Qué hacer:</b> un Discord o un grupo de WhatsApp con canal de noticias y una pregunta semanal a la comunidad.</p><p class="ev">Evidencia: el informe recomienda espacios propios por la dependencia de las plataformas; SPILNEWS (Países Bajos) opina con sus jóvenes por WhatsApp.</p></details>
+<h3 class="d">Semana tipo</h3>
+<div class="wk">
+<div><b class="d">Lun</b>Video corto con el dato del parche</div><div><b class="d">Mar</b>Carrusel: qué cambió y qué significa</div><div><b class="d">Mié</b>Encuesta: ¿qué explicamos?</div><div><b class="d">Jue</b>Video largo con capítulos</div><div><b class="d">Vie</b>Hilo: rumor frente a oficial</div><div><b class="d">Sáb</b>Directo o preguntas en el Discord</div><div><b class="d">Dom</b>Resumen de la semana</div>
+</div>
+<h3 class="d">Cómo medir</h3>
+<p>Alcance, guardados y compartidos, retención del video, comentarios, miembros nuevos del Discord y porcentaje de piezas con fuente. Primero se mide una línea base; las metas numéricas vienen después.</p>
+<p class="nota"><b>Ojo.</b> Es una propuesta basada en los datos y en la observación de la comunidad. La semana tipo es un ejemplo y debe ajustarse al equipo y a la audiencia.</p>
+<button class="cta" type="button" data-share>Comparte este plan</button>
+</article></section>
+
+<section class="soc" id="redes"><div>
+<h2 class="d">Las 3 infografías para redes</h2>
+<p>Formato vertical 4:5 (1080 × 1350 px), listas para Instagram o TikTok. Cada una cierra con un llamado a la acción. Toca una imagen para abrirla y descargarla.</p>
+<div class="gal">
+<figure><img src="img/infografia-1.png" alt="Infografía 1: el 39 % de los jóvenes de 18 a 24 años se informa principalmente en redes sociales. Llamado a la acción: guárdalo y compártelo con tu equipo." loading="lazy"><a href="img/infografia-1.png" download>Descargar 1</a></figure>
+<figure><img src="img/infografia-2.png" alt="Infografía 2: los jóvenes prefieren ver y seguir personas; 51 % presta más atención a creadores y 73 % ve videos breves de noticias cada semana. Así se adaptan los medios. Llamado a la acción: cuéntanos en comentarios dónde te informas." loading="lazy"><a href="img/infografia-2.png" download>Descargar 2</a></figure>
+<figure><img src="img/infografia-3.png" alt="Infografía 3: el 60 % de los jóvenes se preocupa por distinguir qué es real y qué es falso en internet. Tres preguntas antes de compartir una filtración. Llamado a la acción: compártelo con quien reenvía rumores." loading="lazy"><a href="img/infografia-3.png" download>Descargar 3</a></figure>
+</div></div></section>
+
+<section class="why" id="criterios"><div>
+<h2 class="d">Cómo se pensó este portal</h2>
+<ul>
+<li><b>Creatividad y originalidad</b>Las noticias de videojuegos como tema periodístico, una estética de partida y tres infografías con diseños distintos: marcador, poderes y reloj.</li>
+<li><b>Adecuación al público objetivo</b>Jóvenes de 18 a 24 años que se informan en redes. La comunidad gamer (competitiva, casual y social) sirve de caso de estudio. Datos del Instituto Reuters.</li>
+<li><b>Planificación mobile first</b>El diseño parte en 390 px: columnas que se apilan, botones grandes, textos legibles con una mano e imágenes 4:5 para redes.</li>
+<li><b>Calidad de los productos</b>Datos reales con fuente, notas de limitación, ejemplos marcados como tales y un plan de acción que sale de la evidencia.</li>
+<li><b>Uso del storytelling</b>Tres rondas y un plan: dónde se informan los jóvenes, cómo se adaptan los medios y cómo verificar. El lector participa: toca filas, cambia el año, elige una estrategia y mueve el reloj.</li>
+<li><b>Calidad de la presentación</b>Portal long-form con navegación por rondas, fuentes visibles y un cierre claro en cada pieza.</li>
+<li><b>Dominio del lenguaje visual</b>Paleta violeta, azul, amarillo y rosa, tipografía de titulares gruesa, tarjetas con borde y sombra, coherentes entre la web y las imágenes.</li>
+</ul></div></section>
 
 <section class="end"><h2 class="d">Informar también es acompañar a quien juega</h2>
 <p>Dato claro, fuente a la vista y una pregunta para conversar: así se cuenta una noticia en una comunidad gamer.</p></section>
@@ -193,14 +273,21 @@ $("#rows1").innerHTML=bars([
 const S={2015:[21,36,28,15],2025:[39,24,21,16]},cl=["ca","cy","cw","cg"];
 $("#sb").innerHTML=cl.map(c=>`<span class="${c}" style="--w:0"></span>`).join("");
 function setY(y){document.querySelectorAll("#sb span").forEach((e,i)=>{e.style.setProperty("--w",S[y][i]);e.textContent=S[y][i]+" %"});
- document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.y==y))}
+ document.querySelectorAll(".tabs button[data-y]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.y==y))}
 setY(2025);
 $("#rk").innerHTML=[["Instagram",30],["YouTube",23],["TikTok",22],["Facebook",16]].map(r=>`<li>${r[0]}<div class="ln"><div class="t"><i class="y" style="--w:${r[1]/50*100}%"></i></div><em class="y">${r[1]} %</em></div></li>`).join("")+`<li style="display:block;font-size:12.5px;color:#e4e2ff">En 2014, Facebook lo usaba el 47 % de los jóvenes.</li>`;
 
-$("#s1").innerHTML=bars([["Alcance",9,null,"Un video bien contado sale del círculo de seguidores."],["Ritmo",9,null,"«Noticias última hora»: el dato en segundos."],["Conversación",3,null,"Los comentarios existen, pero el hilo se pierde rápido."],["Eventos y sorteos",4,null,"Se anuncian, pero se organizan en otro lado."]],10,"/10");
-$("#s2").innerHTML=bars([["Alcance",2,null,"Llega a quien ya es parte de la comunidad."],["Ritmo",5,null,"Un canal de noticias ordena lo nuevo."],["Conversación",9,null,"Chat general y canales por tema sostienen el debate."],["Eventos y sorteos",8,null,"Premios, eventos y búsqueda de equipo."]],10,"/10");
 
+const PW=[["Video","Formato","Videos verticales y pestañas de video dentro de sus propias apps.","The Economist, The New York Times y CNN abrieron pestañas de video en sus aplicaciones."],
+["Personas","Voz","Una cara y una voz cercana que explica la noticia en lugar de una marca distante.","HugoDécrypte (Francia) y Ac2ality (más de 6 millones de seguidores en TikTok) traducen las noticias para jóvenes."],
+["Lenguaje","Claridad","Información concisa, sin jerga, y resúmenes breves que se deslizan como un video.","The Daily Aus nació como boletín en Instagram con periodistas jóvenes. CNA lanzó resúmenes con IA que se deslizan como en TikTok."],
+["Comunidad","Diálogo","Escuchar a la audiencia y llevarla a espacios propios, no solo a las plataformas.","SPILNEWS (Países Bajos) mantiene una comunidad de WhatsApp donde los jóvenes opinan sobre qué se cubre."]];
+$("#pw").innerHTML=PW.map((x,i)=>`<button type="button" data-p="${i}" aria-pressed="${i==0}">${x[0]}</button>`).join("");
+function pw(i){const x=PW[i];$("#pn").innerHTML=`<h4 class="d">${x[1]}</h4><p>${x[2]}</p><span class="chip">Ejemplo: ${x[3]}</span>`;document.querySelectorAll("#pw button").forEach((b,k)=>b.setAttribute("aria-pressed",k==i))}
+pw(0);
+function count(card){card.querySelectorAll("[data-n]").forEach(e=>{const n=+e.dataset.n,dec=(e.dataset.n.split(".")[1]||"").length,u=e.dataset.u;let t=0;const id=setInterval(()=>{t+=.05;if(t>=1){t=1;clearInterval(id)}e.textContent=(n*t).toFixed(dec).replace(".",",")+u},30)})}
 document.addEventListener("click",e=>{
+ const pb=e.target.closest("#pw button");if(pb){pw(+pb.dataset.p);return}
  const r=e.target.closest(".row");
  if(r){r.closest(".card").querySelector(".det").textContent=r.dataset.d;return}
  const t=e.target.closest(".tabs button");if(t){setY(t.dataset.y);return}
@@ -218,8 +305,9 @@ function clock(){const h=+hr.value,ok=h>=30;$("#ho").textContent=h+" h";$("#of")
 hr.addEventListener("input",clock);
 
 function ring(){let v=0;const R=$("#ring"),id=setInterval(()=>{v+=2;if(v>=60){v=60;clearInterval(id)}R.style.setProperty("--v",v);R.firstChild.textContent=v+" %"},25)}
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("on");if(x.target.closest("#r3"))ring();io.unobserve(x.target)}}),{threshold:.15});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("on");if(x.target.closest("#r3"))ring();if(x.target.closest("#r2"))count(x.target);io.unobserve(x.target)}}),{threshold:.15});
 document.querySelectorAll(".card").forEach(c=>io.observe(c));
 </script>
 </body>
+</html>
 </html>
